@@ -7,9 +7,9 @@ services:
       - "25565:25565"
     environment:
       EULA: "TRUE"
-      TYPE: "PAPER"          # best default (fast, plugins)
+      TYPE: "PAPER"
       VERSION: "LATEST"
-      MEMORY: "6G"           # adjust if needed
+      MEMORY: "6G"
       MAX_PLAYERS: "15"
       MOTD: "jaydeez grassy venv"
       ENABLE_WHITELIST: "false"
