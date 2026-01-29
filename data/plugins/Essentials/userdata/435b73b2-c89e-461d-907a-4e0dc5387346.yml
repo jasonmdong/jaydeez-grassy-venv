@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 172.19.0.1
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1769716272175
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1769716408112
+  login: 1769713347636
+money: '0'
+last-account-name: spaghettito
+lastlocation:
+  world: 53ec25bc-870c-4db7-b2c2-960e1675c89c
+  world-name: world
+  x: -38.53031521627739
+  y: 62.33263945014257
+  z: -1356.4845603646475
+  yaw: -155.0901336669922
+  pitch: -5.5499958992004395
+logoutlocation:
+  world: 53ec25bc-870c-4db7-b2c2-960e1675c89c
+  world-name: world
+  x: 106.23919074974883
+  y: 62.110764312744145
+  z: -1536.1924992189656
+  yaw: -83.78939819335938
+  pitch: 23.850004196166992
