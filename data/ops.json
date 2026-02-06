@@ -1,8 +1,8 @@
 [
   {
-    "uuid": "435b73b2-c89e-461d-907a-4e0dc5387346",
+    "uuid": "cf803755-8c3d-3835-b46c-e96de5b854bb",
     "name": "spaghettito",
     "level": 4,
-    "bypassesPlayerLimit": false
+    "bypassesPlayerLimit": true
   }
 ]

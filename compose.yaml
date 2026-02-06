@@ -12,6 +12,6 @@ services:
       MEMORY: "6G"           # adjust if needed
       MAX_PLAYERS: "15"
       MOTD: "jaydeez grassy venv"
-      ENABLE_WHITELIST: "false"
+
     volumes:
       - ./data:/data
